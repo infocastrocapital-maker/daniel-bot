@@ -5,11 +5,19 @@ const axios = require("axios");
 require("dotenv").config();
 
 // 🔹 Inicializar Firebase
-const serviceAccount = require("./serviceAccountKey.json");
-
 admin.initializeApp({
-  credential: admin.credential.cert(serviceAccount)
+  credential: admin.credential.cert({
+    projectId: process.env.GOOGLE_PROJECT_ID,
+    clientEmail: process.env.GOOGLE_CLIENT_EMAIL,
+    privateKey: process.env.GOOGLE_PRIVATE_KEY.replace(/\\n/g, '\n'),
+  }),
 });
+
+//		const serviceAccount = require("./serviceAccountKey.json");
+
+//		admin.initializeApp({
+  //		credential: admin.credential.cert(serviceAccount)
+// 		});
 
 const db = admin.firestore();
 
