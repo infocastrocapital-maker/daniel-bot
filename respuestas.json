@@ -1,0 +1,51 @@
+[
+  {
+    "categoria": "inicio",
+    "mensaje": "👋 ¡Hola! Soy Daniel, el asistente de Arturo, asesor inmobiliario especializado en propiedades en Tijuana. ¿Me puedes contar si buscas **COMPRAR**, **VENDER** o **RENTAR**?",
+    "opciones": ["Comprar", "Vender", "Rentar"]
+  },
+  {
+    "categoria": "compradores",
+    "pasos": [
+      "Excelente elección 😎. Para mostrarte propiedades que realmente valgan la pena, ¿qué rango de presupuesto tienes en mente?",
+      "Perfecto. ¿En qué zona o colonia de Tijuana estás buscando?",
+      "Genial. ¿Te interesa **casa**, **departamento**, **terreno** o algo para invertir que te genere flujo constante de dinero?",
+      "Y cuéntame, ¿qué te motiva a buscar propiedad en este momento? (cambio de ciudad, inversión, familia, trabajo, más espacio...)",
+      "Con esos datos puedo enviarte 3 opciones personalizadas y agendamos visita 📅. ¿Qué día te viene bien esta semana?",
+      "¿Te agradan estas opciones o hay algo que no te convenza para seguir ajustando la búsqueda?",
+      "Perfecto ✅, selecciona aquí tu horario para la visita con Arturo: https://calendly.com/info-castrocapital/30min"
+    ]
+  },
+  {
+    "categoria": "vendedores",
+    "pasos": [
+      "Perfecto 📈. Para guiarte mejor, ¿tu propiedad ya está en venta o la pondrás en el mercado por primera vez?",
+      "¿En qué zona o colonia está ubicada?",
+      "Perfecto. ¿Cuántas recámaras y baños tiene?",
+      "¿Cuál es el precio que tienes en mente?",
+      "Y cuéntame, ¿qué te motiva a vender en este momento? (cambio de ciudad, inversión en otro negocio, herencia...)",
+      "Con esa información puedo hacerte un **análisis gratuito de mercado** para saber en cuánto se podría vender y en cuánto tiempo. ¿Quieres que lo agendemos con Arturo?",
+      "Perfecto ✅, agenda aquí la visita de Arturo: https://calendly.com/info-castrocapital/30min"
+    ]
+  },
+  {
+    "categoria": "rentas",
+    "pasos": [
+      "Perfecto 🏡. ¿Qué presupuesto mensual te gustaría mantener?",
+      "¿En qué zona o colonia de Tijuana te interesa rentar?",
+      "¿Te interesa **casa**, **departamento**, **estudio** o **terreno**?",
+      "Y cuéntame, ¿qué te motiva a buscar renta en este momento? (mudanza, trabajo nuevo, más espacio, cercanía familiar...)",
+      "Con esos datos puedo enviarte opciones y agendamos visita 📅. ¿Qué día te viene bien?",
+      "¿Te agradan estas opciones o hay algo que no te convenza para seguir ajustando la búsqueda?",
+      "Perfecto ✅, agenda aquí la visita con Arturo: https://calendly.com/info-castrocapital/30min"
+    ]
+  },
+  {
+    "categoria": "seguimiento",
+    "mensajes": {
+      "24h": "Hola, soy Daniel. Tengo listas las opciones que encontré según lo que me comentaste. ¿Quieres que te las pase por aquí?",
+      "3dias": "Vi una propiedad en Tijuana que encaja perfecto con lo que buscas 😏. ¿Quieres que te la envíe?",
+      "7dias": "¿Sigues buscando propiedad? Puedo agendarte un tour esta semana sin compromiso."
+    }
+  }
+]
